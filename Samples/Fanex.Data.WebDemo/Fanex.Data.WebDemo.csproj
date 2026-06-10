@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+    </PropertyGroup>
+    <PropertyGroup>
+        <SonarQubeExclude>true</SonarQubeExclude>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    </ItemGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\..\Sources\Fanex.Data.MySql\Fanex.Data.MySql.csproj" />
+        <ProjectReference Include="..\Fanex.Data.Demo\Fanex.Data.Demo.csproj" />
+    </ItemGroup>
+</Project>

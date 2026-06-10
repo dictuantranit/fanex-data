@@ -1,0 +1,129 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34003.232
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sources", "Sources", "{8ACEFD48-0238-45E0-B422-F0797FB66DCB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}"
+	ProjectSection(SolutionItems) = preProject
+		Tests\Directory.build.props = Tests\Directory.build.props
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Samples", "Samples", "{9355679A-533B-43F0-ABB0-1548ECF12CFA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data", "Sources\Fanex.Data\Fanex.Data.csproj", "{25D651F8-CD97-497C-90F9-7781D98EB6AF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{317F8A63-6154-4357-B0BD-8F5F246D5CB8}"
+	ProjectSection(SolutionItems) = preProject
+		build.ps1 = build.ps1
+		Directory.build.props = Directory.build.props
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.Tests", "Tests\Fanex.Data.Tests\Fanex.Data.Tests.csproj", "{55AE5939-371B-4642-A3C2-C5B44C5C12F5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.SampleData", "Tests\Fanex.Data.SampleData\Fanex.Data.SampleData.csproj", "{2CE560C4-925F-4FBD-A3CD-376F46921491}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.Repository", "Sources\Fanex.Data.Repository\Fanex.Data.Repository.csproj", "{9D26E0EF-8D0D-4C13-A38F-1E6E6D93BD02}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.Repository.Tests", "Tests\Fanex.Data.Repository.Tests\Fanex.Data.Repository.Tests.csproj", "{762960F7-D775-4571-8B68-B85A9CA15089}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.Demo", "Samples\Fanex.Data.Demo\Fanex.Data.Demo.csproj", "{11FCA734-26EE-4C97-9BFD-B81AC03FAADE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.DemoConsole", "Samples\Fanex.Data.DemoConsole\Fanex.Data.DemoConsole.csproj", "{3CE06DAF-1C37-40DD-9141-452AEDA11E1B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.MySql", "Sources\Fanex.Data.MySql\Fanex.Data.MySql.csproj", "{B9286076-DABC-482A-AFB8-0F905B060117}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.SqlServer", "Sources\Fanex.Data.SqlServer\Fanex.Data.SqlServer.csproj", "{6004B050-B30C-4C34-BECF-8359F0CB1ABA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.WebDemo", "Samples\Fanex.Data.WebDemo\Fanex.Data.WebDemo.csproj", "{EF814970-69E1-48FE-BDFA-361ABF4BA4FA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.SqlServer.Tests", "Tests\Fanex.Data.SqlServer.Tests\Fanex.Data.SqlServer.Tests.csproj", "{A746F5EC-D2C1-418B-839C-590DAD2B4774}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "Fanex.Data.IntegrationTests", "Tests\Fanex.Data.IntegrationTests\Fanex.Data.IntegrationTests.shproj", "{7F03F04C-B29E-4ED3-A132-DECFF02DB9E9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fanex.Data.MySql.Tests", "Tests\Fanex.Data.MySql.Tests\Fanex.Data.MySql.Tests.csproj", "{98E92265-FE87-48D4-8819-13FA0A196198}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{25D651F8-CD97-497C-90F9-7781D98EB6AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25D651F8-CD97-497C-90F9-7781D98EB6AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25D651F8-CD97-497C-90F9-7781D98EB6AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25D651F8-CD97-497C-90F9-7781D98EB6AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55AE5939-371B-4642-A3C2-C5B44C5C12F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55AE5939-371B-4642-A3C2-C5B44C5C12F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55AE5939-371B-4642-A3C2-C5B44C5C12F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55AE5939-371B-4642-A3C2-C5B44C5C12F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CE560C4-925F-4FBD-A3CD-376F46921491}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CE560C4-925F-4FBD-A3CD-376F46921491}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CE560C4-925F-4FBD-A3CD-376F46921491}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CE560C4-925F-4FBD-A3CD-376F46921491}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D26E0EF-8D0D-4C13-A38F-1E6E6D93BD02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D26E0EF-8D0D-4C13-A38F-1E6E6D93BD02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D26E0EF-8D0D-4C13-A38F-1E6E6D93BD02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D26E0EF-8D0D-4C13-A38F-1E6E6D93BD02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{762960F7-D775-4571-8B68-B85A9CA15089}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{762960F7-D775-4571-8B68-B85A9CA15089}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{762960F7-D775-4571-8B68-B85A9CA15089}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{762960F7-D775-4571-8B68-B85A9CA15089}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11FCA734-26EE-4C97-9BFD-B81AC03FAADE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11FCA734-26EE-4C97-9BFD-B81AC03FAADE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11FCA734-26EE-4C97-9BFD-B81AC03FAADE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11FCA734-26EE-4C97-9BFD-B81AC03FAADE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CE06DAF-1C37-40DD-9141-452AEDA11E1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CE06DAF-1C37-40DD-9141-452AEDA11E1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CE06DAF-1C37-40DD-9141-452AEDA11E1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CE06DAF-1C37-40DD-9141-452AEDA11E1B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9286076-DABC-482A-AFB8-0F905B060117}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9286076-DABC-482A-AFB8-0F905B060117}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9286076-DABC-482A-AFB8-0F905B060117}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9286076-DABC-482A-AFB8-0F905B060117}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6004B050-B30C-4C34-BECF-8359F0CB1ABA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6004B050-B30C-4C34-BECF-8359F0CB1ABA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6004B050-B30C-4C34-BECF-8359F0CB1ABA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6004B050-B30C-4C34-BECF-8359F0CB1ABA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF814970-69E1-48FE-BDFA-361ABF4BA4FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF814970-69E1-48FE-BDFA-361ABF4BA4FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF814970-69E1-48FE-BDFA-361ABF4BA4FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF814970-69E1-48FE-BDFA-361ABF4BA4FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A746F5EC-D2C1-418B-839C-590DAD2B4774}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A746F5EC-D2C1-418B-839C-590DAD2B4774}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A746F5EC-D2C1-418B-839C-590DAD2B4774}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A746F5EC-D2C1-418B-839C-590DAD2B4774}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98E92265-FE87-48D4-8819-13FA0A196198}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98E92265-FE87-48D4-8819-13FA0A196198}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98E92265-FE87-48D4-8819-13FA0A196198}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98E92265-FE87-48D4-8819-13FA0A196198}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{25D651F8-CD97-497C-90F9-7781D98EB6AF} = {8ACEFD48-0238-45E0-B422-F0797FB66DCB}
+		{55AE5939-371B-4642-A3C2-C5B44C5C12F5} = {4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}
+		{2CE560C4-925F-4FBD-A3CD-376F46921491} = {4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}
+		{9D26E0EF-8D0D-4C13-A38F-1E6E6D93BD02} = {8ACEFD48-0238-45E0-B422-F0797FB66DCB}
+		{762960F7-D775-4571-8B68-B85A9CA15089} = {4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}
+		{11FCA734-26EE-4C97-9BFD-B81AC03FAADE} = {9355679A-533B-43F0-ABB0-1548ECF12CFA}
+		{3CE06DAF-1C37-40DD-9141-452AEDA11E1B} = {9355679A-533B-43F0-ABB0-1548ECF12CFA}
+		{B9286076-DABC-482A-AFB8-0F905B060117} = {8ACEFD48-0238-45E0-B422-F0797FB66DCB}
+		{6004B050-B30C-4C34-BECF-8359F0CB1ABA} = {8ACEFD48-0238-45E0-B422-F0797FB66DCB}
+		{EF814970-69E1-48FE-BDFA-361ABF4BA4FA} = {9355679A-533B-43F0-ABB0-1548ECF12CFA}
+		{A746F5EC-D2C1-418B-839C-590DAD2B4774} = {4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}
+		{7F03F04C-B29E-4ED3-A132-DECFF02DB9E9} = {4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}
+		{98E92265-FE87-48D4-8819-13FA0A196198} = {4C1ACAC7-5652-46F5-9438-DD2D2BFADA0F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ACB08B10-0594-42C8-A77B-3CF87D42D808}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		Tests\Fanex.Data.IntegrationTests\Fanex.Data.IntegrationTests.projitems*{7f03f04c-b29e-4ed3-a132-decff02db9e9}*SharedItemsImports = 13
+		Tests\Fanex.Data.IntegrationTests\Fanex.Data.IntegrationTests.projitems*{98e92265-fe87-48d4-8819-13fa0a196198}*SharedItemsImports = 5
+		Tests\Fanex.Data.IntegrationTests\Fanex.Data.IntegrationTests.projitems*{a746f5ec-d2c1-418b-839c-590dad2b4774}*SharedItemsImports = 5
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net7.0;net471;</TargetFrameworks>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.ValueTuple" Version="4.5.0" />
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\..\Sources\Fanex.Data.MySql\Fanex.Data.MySql.csproj" />
+    <ProjectReference Include="..\Fanex.Data.SampleData\Fanex.Data.SampleData.csproj" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <PackageReference Update="xunit" Version="2.5.3" />
+    <PackageReference Update="xunit.runner.visualstudio" Version="2.5.3">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="..\Fanex.Data.IntegrationTests\Fanex.Data.IntegrationTests.projitems" Label="Shared" />
+</Project>

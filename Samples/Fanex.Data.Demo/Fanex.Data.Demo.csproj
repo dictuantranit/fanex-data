@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+    </PropertyGroup>
+    <PropertyGroup>
+        <!-- Exclude the project from analysis -->
+        <SonarQubeExclude>true</SonarQubeExclude>
+        <NoWarn>$(NoWarn);S131,S1192,S2325,S3874,S4055</NoWarn>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\..\Sources\Fanex.Data.Repository\Fanex.Data.Repository.csproj" />
+        <ProjectReference Include="..\..\Sources\Fanex.Data\Fanex.Data.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Category.cs" Link="Models\Category.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Customer.cs" Link="Models\Customer.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Employee.cs" Link="Models\Employee.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Entity.cs" Link="Models\Entity.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\IncomparablePropertyAttribute.cs" Link="Models\IncomparablePropertyAttribute.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\MostExpensiveProduct.cs" Link="Models\MostExpensiveProduct.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Order.cs" Link="Models\Order.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\OrderDetails.cs" Link="Models\OrderDetails.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\OrderedProduct.cs" Link="Models\OrderedProduct.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Product.cs" Link="Models\Product.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Shipper.cs" Link="Models\Shipper.cs" />
+        <Compile Include="..\..\Tests\Fanex.Data.SampleData\Models\Supplier.cs" Link="Models\Supplier.cs" />
+    </ItemGroup>
+    <ItemGroup>
+        <Content Include="App_Data\SPNames.xml">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+    <ItemGroup>
+        <Folder Include="Models\" />
+    </ItemGroup>
+</Project>

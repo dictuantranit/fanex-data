@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk" ToolsVersion="15.0">
+  <PropertyGroup>
+    <TargetFrameworks>net471;netstandard2.0;net5.0;net7.0</TargetFrameworks>
+    <Description>Provide some common methods of a data access layer, using Fanex.Data as the under Micro-ORM.</Description>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net471'">
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Fanex.Data\Fanex.Data.csproj" />
+  </ItemGroup>
+</Project>

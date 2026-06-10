@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Functions>
+    <Setting Key="SpecialDataTypeTesting" SpName="SpecialDataTypeTesting" DbName="FanexDataTests">
+        <Mapping DataField="CustomerID" ObjectProperty="Id"></Mapping>
+    </Setting>
+</Functions>

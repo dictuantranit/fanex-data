@@ -1,0 +1,21 @@
+<Project>
+    <PropertyGroup>
+        <Authors>R&amp;D Team</Authors>
+        <Company>Nexcel Solutions</Company>
+        <Copyright>2018 Nexdev</Copyright>
+        <PackageProjectUrl>https://gitlab.nexdev.net/infrastructure/fanex-data</PackageProjectUrl>
+        <RepositoryUrl>https://gitlab.nexdev.net/infrastructure/fanex-data</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <PackageReleaseNotes>https://gitlab.nexdev.net/infrastructure/fanex-data/milestones/3</PackageReleaseNotes>
+        <PackageIconUrl>https://gitlab.nexdev.net/uploads/-/system/project/avatar/100/new-idea.png</PackageIconUrl>
+        <DefaultLanguage>en-US</DefaultLanguage>
+        <LangVersion>latest</LangVersion>
+        <IncludeSymbols>false</IncludeSymbols>
+        <Version>4.2.3-beta1</Version>
+    </PropertyGroup>
+    <PropertyGroup>
+        <NoWarn>AD0001,S2436,S3240,S126,S131,S3908,S4049,S1200,S4457,S4136</NoWarn>
+        <Features>IOperation</Features>
+    </PropertyGroup>
+       
+</Project>

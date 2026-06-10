@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Functions>
+    <Setting Key="SettingKeyWithInvalidConfiguration" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true">
+        <Mapping DataField="ColumnName1" ObjectProperty="PropertyName1" Class="ClassName" />
+        <Mapping DataField="ColumnName2" ObjectProperty="PropertyName2" />
+    </Setting>
+</Functions>

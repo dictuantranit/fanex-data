@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <MSBuildAllProjects>$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <SharedGUID>7f03f04c-b29e-4ed3-a132-decff02db9e9</SharedGUID>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration">
+    <Import_RootNamespace>Fanex.Data.IntegrationTests</Import_RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DapperAsyncTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DapperTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DapperWithMultiMappingAsyncTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DapperWithMultiMappingTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DapperWithUnbufferedTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DataReaderAsyncTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DataReaderTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DataSetAsyncTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\DataSetTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\ExecuteNonQueryTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\ExecuteScalarTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\MultiReaderTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\MultiReaderWithMultiMappingTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\QueryWithFirmParametersTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ObjectDb\SpecialCasesTests.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ParameterSets\EmployeeTerritory.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ParameterSets\EmployeeTerritoryInsert.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ParameterSets\OrderByIdQuery.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ParameterSets\OrderCountByProductIdQuery.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)ParameterSets\OrdersByCustomerIdQuery.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="$(MSBuildThisFileDirectory)App_Data\SPNames.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

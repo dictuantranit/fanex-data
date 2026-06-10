@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Functions>
+    <Function Name="Order">
+        <Setting Key="GetOrder" SpName="OrderById" DbName="FanexDataTests">
+            <Mapping DataField="OrderId" ObjectProperty="Id" Class="Order" />
+            <Mapping DataField="CustomerID" ObjectProperty="Id" Class="Customer" />
+            <Mapping DataField="CustomerAddress" ObjectProperty="Address" Class="Customer" />
+            <Mapping DataField="CustomerCity" ObjectProperty="City" Class="Customer" />
+            <Mapping DataField="CustomerRegion" ObjectProperty="Region" Class="Customer" />
+            <Mapping DataField="CustomerPostalCode" ObjectProperty="PostalCode" Class="Customer" />
+            <Mapping DataField="CustomerCountry" ObjectProperty="Country" Class="Customer" />
+            <Mapping DataField="CustomerPhone" ObjectProperty="Phone" Class="Customer" />
+            <Mapping DataField="CustomerFax" ObjectProperty="Fax" Class="Customer" />
+            <Mapping DataField="EmployeeID" ObjectProperty="Id" Class="Employee" />
+            <Mapping DataField="EmployeeAddress" ObjectProperty="Address" Class="Employee" />
+            <Mapping DataField="EmployeeCity" ObjectProperty="City" Class="Employee" />
+            <Mapping DataField="EmployeeRegion" ObjectProperty="Region" Class="Employee" />
+            <Mapping DataField="EmployeePostalCode" ObjectProperty="PostalCode" Class="Employee" />
+            <Mapping DataField="EmployeeCountry" ObjectProperty="Country" Class="Employee" />
+            <Mapping DataField="EmployeePhone" ObjectProperty="HomePhone" Class="Employee" />
+            <Mapping DataField="ShipperID" ObjectProperty="Id" Class="Shipper" />
+            <Mapping DataField="ShipperCompany" ObjectProperty="CompanyName" Class="Shipper" />
+            <Mapping DataField="ShipperPhone" ObjectProperty="Phone" Class="Shipper" />
+        </Setting>
+        <Setting Key="FilterOrder" SpName="OrdersByFilters" DbName="FanexDataTests">
+            <Mapping DataField="OrderId" ObjectProperty="Id" Class="Order" />
+            <Mapping DataField="CustomerID" ObjectProperty="Id" Class="Customer" />
+            <Mapping DataField="CustomerAddress" ObjectProperty="Address" Class="Customer" />
+            <Mapping DataField="CustomerCity" ObjectProperty="City" Class="Customer" />
+            <Mapping DataField="CustomerRegion" ObjectProperty="Region" Class="Customer" />
+            <Mapping DataField="CustomerPostalCode" ObjectProperty="PostalCode" Class="Customer" />
+            <Mapping DataField="CustomerCountry" ObjectProperty="Country" Class="Customer" />
+            <Mapping DataField="CustomerPhone" ObjectProperty="Phone" Class="Customer" />
+            <Mapping DataField="CustomerFax" ObjectProperty="Fax" Class="Customer" />
+            <Mapping DataField="EmployeeID" ObjectProperty="Id" Class="Employee" />
+            <Mapping DataField="EmployeeAddress" ObjectProperty="Address" Class="Employee" />
+            <Mapping DataField="EmployeeCity" ObjectProperty="City" Class="Employee" />
+            <Mapping DataField="EmployeeRegion" ObjectProperty="Region" Class="Employee" />
+            <Mapping DataField="EmployeePostalCode" ObjectProperty="PostalCode" Class="Employee" />
+            <Mapping DataField="EmployeeCountry" ObjectProperty="Country" Class="Employee" />
+            <Mapping DataField="EmployeePhone" ObjectProperty="HomePhone" Class="Employee" />
+            <Mapping DataField="ShipperID" ObjectProperty="Id" Class="Shipper" />
+            <Mapping DataField="ShipperCompany" ObjectProperty="CompanyName" Class="Shipper" />
+            <Mapping DataField="ShipperPhone" ObjectProperty="Phone" Class="Shipper" />
+        </Setting>
+        <Setting Key="GetOrderDetails" SpName="OrderDetailsByOrderId" DbName="FanexDataTests">
+            <Mapping DataField="OrderId" ObjectProperty="Id" Class="Order" />
+            <Mapping DataField="ProductID" ObjectProperty="Id" Class="Product" />
+            <Mapping DataField="OriginalUnitPrice" ObjectProperty="UnitPrice" Class="Product" />
+            <Mapping DataField="SupplierID" ObjectProperty="Id" Class="Supplier" />
+            <Mapping DataField="CategoryID" ObjectProperty="Id" Class="Category" />
+            <Mapping DataField="CustomerID" ObjectProperty="Id" Class="Customer" />
+            <Mapping DataField="CustomerAddress" ObjectProperty="Address" Class="Customer" />
+            <Mapping DataField="CustomerCity" ObjectProperty="City" Class="Customer" />
+            <Mapping DataField="CustomerRegion" ObjectProperty="Region" Class="Customer" />
+            <Mapping DataField="CustomerPostalCode" ObjectProperty="PostalCode" Class="Customer" />
+            <Mapping DataField="CustomerCountry" ObjectProperty="Country" Class="Customer" />
+            <Mapping DataField="CustomerPhone" ObjectProperty="Phone" Class="Customer" />
+            <Mapping DataField="CustomerFax" ObjectProperty="Fax" Class="Customer" />
+            <Mapping DataField="EmployeeID" ObjectProperty="Id" Class="Employee" />
+            <Mapping DataField="EmployeeAddress" ObjectProperty="Address" Class="Employee" />
+            <Mapping DataField="EmployeeCity" ObjectProperty="City" Class="Employee" />
+            <Mapping DataField="EmployeeRegion" ObjectProperty="Region" Class="Employee" />
+            <Mapping DataField="EmployeePostalCode" ObjectProperty="PostalCode" Class="Employee" />
+            <Mapping DataField="EmployeeCountry" ObjectProperty="Country" Class="Employee" />
+            <Mapping DataField="EmployeePhone" ObjectProperty="HomePhone" Class="Employee" />
+            <Mapping DataField="ShipperID" ObjectProperty="Id" Class="Shipper" />
+            <Mapping DataField="ShipperCompany" ObjectProperty="CompanyName" Class="Shipper" />
+            <Mapping DataField="ShipperPhone" ObjectProperty="Phone" Class="Shipper" />
+        </Setting>
+        <Setting Key="InsertEmployeeTerritory" SpName="InsertEmployeeTerritory" DbName="FanexDataTests"></Setting>
+        <Setting Key="DeleteEmployeeTerritory" SpName="DeleteEmployeeTerritory" DbName="FanexDataTests"></Setting>
+        <Setting Key="OrdersCount" SpName="OrderCountByProduct" DbName="FanexDataTests"></Setting>
+        <Setting Key="TenMostExpensiveProducts" SpName="TenMostExpensiveProducts" DbName="FanexDataTests">
+            <Mapping DataField="TenMostExpensiveProducts" ObjectProperty="ProductName" />
+        </Setting>
+        <Setting Key="GetCustomer" SpName="CustomerByID" DbName="FanexDataTests">
+            <Mapping DataField="CustomerID" ObjectProperty="Id" />
+        </Setting>
+    </Function>
+</Functions>

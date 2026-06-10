@@ -1,0 +1,16 @@
+<Project>
+    <Import Project="..\Directory.Build.props" />
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.7.2" />
+    </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net5.0' Or '$(TargetFramework)' == 'net7.0'">
+      <PackageReference Include="Microsoft.Extensions.Configuration" Version="7.0.0" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="7.0.0" />
+    </ItemGroup>
+    
+    <ItemGroup>
+
+      <PackageReference Include="xunit" Version="2.5.1" />
+      <PackageReference Include="xunit.runner.visualstudio" Version="2.5.1" />
+    </ItemGroup>
+</Project>

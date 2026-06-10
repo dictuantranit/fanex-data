@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Functions>
+    <Setting Key="ValidSettingKey" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true" />
+    <Setting Key="EmptyMappingSettingKey" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true"></Setting>
+    <Setting Key="SettingKeyWithColumnMapping" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true">
+        <Mapping DataField="ColumnName" ObjectProperty="PropertyName" Class="ClassName" />
+    </Setting>
+    <Setting Key="SettingKeyWithFirmParameterMapping" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true">
+        <Parameter Name="ParameterName" Value="Value" />
+    </Setting>
+    <Setting Key="SettingKeyWithColumnAndFirmParameterMappingInFormalForm" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true">
+        <Mappings>
+            <Mapping DataField="ColumnName" ObjectProperty="PropertyName" Class="ClassName" />
+        </Mappings>
+        <Parameters>
+            <Parameter Name="ParameterName" Value="Value" />
+        </Parameters>
+    </Setting>
+    <Setting Key="SettingKeyWithColumnAndFirmParameterMappingInInormalForm" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true">
+        <Mapping DataField="ColumnName" ObjectProperty="PropertyName" Class="ClassName" />
+        <Parameter Name="ParameterName" Value="Value" />
+    </Setting>
+    <Setting Key="SettingKeyWithCommandTimeout" SpName="AnySpName" DbName="FanexDataUnitTests" Timeout="1" Plain="true" />
+    <Setting Key="RedundantSettingKey" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true" />
+    <Setting Key="SettingKeyToBeUpdated" SpName="AnySpName" DbName="FanexDataUnitTests" Plain="true" />
+</Functions>
